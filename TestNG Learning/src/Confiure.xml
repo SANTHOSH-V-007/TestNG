@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+    
+    <!-- parametrization task xml
+      <class name="testNG.Task_parametrized"/>  
+	  <parameter name="Fname" value="santhosh"></parameter>
+      <parameter name="Lname" value="vadivel"></parameter>
+      <parameter name="Add" value="11-17/3A,Durga Nagar,Peraiyur"></parameter>
+      <parameter name="email" value="santhoshmohan452@gmail.com"></parameter>
+      <parameter name="phoneNumber" value="9025239872"></parameter>
+      <parameter name="skill" value="Engineering"></parameter>
+      <parameter name="year" value="1927"></parameter>
+      <parameter name="months" value="March"></parameter>
+      <parameter name="days" value="13"></parameter> --> 
+      
+      <class name="testNG.CrossBrowserTesting"/>
+      <parameter name="browser" value="edge"></parameter>
+      <parameter name="Username" value="Admin"></parameter>
+      <parameter name="Password" value="admin123"></parameter>
+
+      
+      
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
